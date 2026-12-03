@@ -2,7 +2,7 @@
 
 EYROVE Prompt Lite is an open-source BYOK Chrome extension for turning images into clear, reusable prompt insights. Bring your own OpenAI-compatible vision endpoint, analyze images in a focused workflow, and keep your settings and recent results in Chrome.
 
-[Experience the released version](https://eyrove.com/en/eyrove-prompt#install) · [Download v0.1.0](https://github.com/geslie1/eyrove-prompt-lite/releases/download/v0.1.0/eyrove-prompt-lite-chrome.zip) · [View releases](https://github.com/geslie1/eyrove-prompt-lite/releases) · [Explore EYROVE Prompt Pro](https://eyrove.com/en/eyrove-prompt)
+[Experience the released version](https://eyrove.com/en/eyrove-prompt#install) · [Download v0.1.3](https://github.com/geslie1/eyrove-prompt-lite/releases/download/v0.1.3/eyrove-prompt-lite-chrome.zip) · [View releases](https://github.com/geslie1/eyrove-prompt-lite/releases) · [Pro service updates](https://eyrove.com/en/eyrove-prompt#release-notes)
 
 ## Features
 
@@ -21,7 +21,7 @@ Open the [EYROVE Prompt experience page](https://eyrove.com/en/eyrove-prompt#ins
 
 To install the latest published build:
 
-1. [Download EYROVE Prompt Lite v0.1.0](https://github.com/geslie1/eyrove-prompt-lite/releases/download/v0.1.0/eyrove-prompt-lite-chrome.zip).
+1. [Download EYROVE Prompt Lite v0.1.3](https://github.com/geslie1/eyrove-prompt-lite/releases/download/v0.1.3/eyrove-prompt-lite-chrome.zip).
 2. Unzip the downloaded package.
 3. Open `chrome://extensions` and enable **Developer mode**.
 4. Select **Load unpacked** and choose the extracted `eyrove-prompt-lite` directory.
