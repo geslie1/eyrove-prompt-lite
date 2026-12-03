@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "EYROVE Prompt Lite",
   "short_name": "EYROVE Lite",
-  "version": "0.1.0",
+  "version": "0.1.3",
   "description": "Open-source BYOK image prompt reverse, local color palette and translation. No image generation.",
   "homepage_url": "https://github.com/geslie1/eyrove-prompt-lite",
   "permissions": [
